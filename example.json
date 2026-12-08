@@ -1,0 +1,1 @@
+{"title":"Event-driven ingestion","context":"Frequent source updates","decision":"Use event stream with replay","alternatives":["Nightly batch","Synchronous API"],"consequences":"Requires schema governance and dead-letter handling"}
